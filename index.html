@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <!-- Navigation -->
+        <nav>
+            <!-- Hidden checkbox -->
+            <input type="checkbox" id="menu-toggle">
+            <!-- Label acts as hamburger -->
+            <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#Projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+
+        <!-- Heading -->
+        <h3>Hi There!</h3>
+        <h1>I am Developer</h1>
+        <h2>I make the complex simple.</h2>
+    </header>
+    <!-- Content -->
+    <main>
+        <!-- Sections -->
+        <section id="about">
+            <h3>Who am i?</h3>
+            <h2>Iam Kavya A R,Full Stack Web Developer</h2>
+            <p> <img src="images/my image.jpg" alt="my image" width="150">
+            <p> Hello!I am Kavya.A.R.I am currently learning Full Stack web development,building my skill in both
+                front-end and back-end technologies.</p>
+            <p>I hold a BSc in Statistics and also a Diploma In Computer Application,which give me a strong foundation
+                in analytical thinking and technical problem-solving.</p>
+            <p>I'm passionate about technology,continuous learning and creating user-friently web applications.</p>
+            </p>
+            <!-- Article -->
+            <article>
+                <p><strong>Name:</strong> Kavya A R <br>
+                    <strong>Age:</strong> 25 <br>
+                    <strong>From:</strong> India <br>
+                    <strong>Email:</strong> kavyaanil299@gmail.com
+                </p>
+            </article>
+            <article>
+                <a href="pdf/KavyaAR_Fresher Copy.pdf" width="100%" target="blank">View CV</a>
+            </article>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="card1">
+                <div class="container">
+                    <h2>Core skills</h2>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Pesponsive Design</li>
+                        <li>Microsoft Excel</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="card2">
+                <div class="container">
+                    <h2>Soft Skills</h2>
+                    <ul>
+                        <li>Communication</li>
+                        <li>Problem solving</li>
+                        <li>Creativity</li>
+                        <li>Time Management</li>
+                        <li>Critical Thinking</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="Projects">
+            <h2>Projects</h2>
+
+            <article>
+                <h3>Project 1:Personal Blog</h3>
+                <p>A simple blog website where I share my thoughts.</p>
+                <a href="https://www.blogger.com/blog/posts/7530644811835865635">View blog</a>
+
+            </article>
+            <article>
+                <h3>Project 2:Supermarket Management System </h3>
+                <a href="pdf/New Doc 08-21-2025 09.41(1).pdf" width="100%" target="blank">View pdf</a>
+            </article>
+            <article>
+                <h3>Project 3:Portfolio</h3>
+                <p>This very portfolio website you are viewing now!</p>
+                <a href="https://dulcet-mochi-0b5474.netlify.app/">View link of portfolio</a>
+                <br><br>
+                <a href="https://cozy-choux-1cd6a2.netlify.app/">View link of form validation</a>
+                <br><br>
+                <a href="https://gregarious-fox-217d8c.netlify.app/">View link of contact form</a>
+            </article>
+        </section>
+        <section id="contact">
+            <h2>Contact form</h2>
+            <div class="form container">
+                <!-- Form -->
+                <form>
+                    <!-- Fieldset -->
+                    <fieldset>
+                        <legend>contact form</legend>
+                        <div class="form group">
+                            <label for="first name">First Name:</label>
+                            <input type="text" id="first name" name="first name" minlength="3" maxlength="50" required
+                                placeholder="Kavya">
+                            <label for="last name">Last Name</label>
+
+                            <input type="text" id="last name" name="last name" minlength="3" maxlength="50" required
+                                placeholder="A R">
+                            <br><br>
+                        </div>
+                        <div class="form group">
+                            <label for="email">Email:</label>
+                            <br>
+                            <!-- placeholder -->
+                            <input type="email" id="email" name="email" required placeholder="example@gmail.com">
+                            <br><br>
+                        </div>
+                        <div class="form group">
+                            <label for="subject">Subject:</label>
+                            <br>
+                            <input type="text" id="subject" name="subject">
+                            <br><br>
+                        </div>
+                        <div class="form group">
+                            <label for="message">Message</label>
+                            <br>
+                            <textarea id="message" name="message" rows="5" cols="30"></textarea>
+                            <br><br>
+                        </div>
+                        <div class="form group">
+                            <label for="phone">Phone Number</label>
+                            <!-- pattern -->
+                            <input type="tel" id="phone" name="phone" pattern="1234-567-089" required
+                                placeholder="eg:1234-567-089">
+                        </div>
+
+                        <br><br>
+                        <!-- button -->
+                        <button type="submit">Submit</button>
+
+                    </fieldset>
+
+                </form>
+
+                <!-- form end -->
+            </div>
+        </section>
+        <footer>
+            <p>&copy;2025 My Portfolio|All Right Reserved</p>
+        </footer>
+</body>
+
+</html>
